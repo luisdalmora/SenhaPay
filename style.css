@@ -6,7 +6,7 @@
 }
 
 body {
-  background-image: url("./imagens/fundo.jpg"); /* Caminho para a imagem de fundo */
+  background-image: url("./imagens/fundo-1920.webp"); /* Caminho para a imagem de fundo */
   background-size: cover; /* Para cobrir toda a tela */
   background-position: center center; /* Centralizar a imagem */
   background-repeat: no-repeat; /* Não repetir a imagem */
@@ -18,6 +18,12 @@ body {
   margin: 0;
   width: auto;
   font-family: "Roboto", sans-serif !important;
+}
+
+@media (min-width: 1921px), (min-height: 1081px) {
+  body {
+    background-image: url("./imagens/fundo-2730.webp");
+  }
 }
 
 .card {
